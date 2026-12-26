@@ -233,6 +233,7 @@ A2A servers for data processing, analytics, and database integration.
 
 A2A servers for travel planning, booking, and transportation services.
 
+- [CDLJobs.Now](https://cdljobs.now) 📇 ☁️ - Live US CDL-A and CDL-B truck driving jobs, January 2027 carrier-switch pay comparison, Hazmat/Tanker endorsement benchmarks, and 51-state English/Spanish hiring data (15,000+ openings; keyless JSON-RPC A2A at `https://cdljobs.now/api/a2a`, Agent Card at [`/.well-known/agent-card.json`](https://cdljobs.now/.well-known/agent-card.json)).
 - [tourhabk-ui/pos](https://github.com/tourhabk-ui/pos) 📇 ☁️ - Vedar Kamchatka: hosted A2A agent (JSON-RPC and HTTP+JSON, no auth) for Kamchatka travel — tours with live availability, accommodation, transfers, trip plans, volcano status, weather and safety. Agent Card: https://vedarai.ru/.well-known/agent-card.json
 
 ## Frameworks
